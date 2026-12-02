@@ -54,6 +54,11 @@ body {
 
 .btn {
   display: block;
+  width: 100%;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  font-family: inherit;
   text-align: center;
   text-decoration: none;
   color: #fff;
@@ -61,6 +66,8 @@ body {
   border-radius: 10px;
   font-weight: 600;
 }
+
+.nota { font-size: 0.8rem; color: #888; text-align: center; }
 .wa { background: #25d366; }
 .ig { background: linear-gradient(45deg, #f09433, #dc2743, #bc1888); }
 .btn:hover { opacity: 0.9; }
@@ -68,3 +75,102 @@ body {
 .agotado { color: #b00020; font-weight: 700; margin-top: 0.5rem; }
 
 .pie { text-align: center; color: #888; padding: 2rem 1rem; font-size: 0.85rem; }
+
+body {
+  background: #1c1c1e;
+}
+
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0.5rem 1rem 1rem;
+}
+
+.filtro {
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  color: #eee;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  padding: 0.5rem 1.1rem;
+  border-radius: 999px;
+  transition: background 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+.filtro:hover {
+  background: rgba(255, 255, 255, 0.18);
+  transform: translateY(-2px);
+}
+
+.filtro.activo {
+  background: #c0392b;
+  border-color: #c0392b;
+  color: #fff;
+}
+
+.filtro:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+.logo {
+  display: block;
+  margin: 0 auto;
+  width: min(280px, 70vw);
+  height: auto;
+  filter: drop-shadow(0 0 3px #fff) drop-shadow(0 0 10px rgba(255, 255, 255, 0.5));
+}
+
+.encabezado p {
+  color: #ccc;
+  font-size: 1.1rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.galeria { position: relative; }
+.galeria img { display: block; }
+
+.flecha {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.flecha:hover { background: rgba(0, 0, 0, 0.8); }
+.flecha.izq { left: 8px; }
+.flecha.der { right: 8px; }
+
+.puntos {
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+.punto {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.55);
+  cursor: pointer;
+}
+.punto.activo { background: #fff; transform: scale(1.25); }

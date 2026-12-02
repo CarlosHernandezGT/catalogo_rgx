@@ -1,26 +1,93 @@
 [
   {
     "id": 1,
-    "nombre": "Soporte para monitor",
-    "descripcion": "Impreso en PETG negro, resistente y ligero.",
-    "precio": 85,
-    "foto": "/fotos/soporte.jpg",
+    "nombre": "Servilletero de Arbol en Espiral",
+    "material": "PLA+",
+    "descripcion": "Ideal para decorar tu mesa y mantener servilletas ordenadas",
+    "precio": 40,
+    "fotos": ["/fotos/soporte.webp", "/fotos/soporte2.webp"],
+    "categoria": ["Navidad", "Útiles"],
     "disponible": true
   },
   {
     "id": 2,
-    "nombre": "Llavero personalizado",
-    "descripcion": "Con el nombre o logo que quieras.",
-    "precio": 15,
-    "foto": "/fotos/llavero.jpg",
+    "nombre": "Servilltero de Muñeco de Gengibre",
+    "material": "PLA+",
+    "descripcion": "Diseño divertido, perfecto para la temporada navideña.",
+    "precio": 30,
+    "fotos": ["/fotos/llavero.webp", "/fotos/llavero2.webp"],
+    "categoria": ["Navidad", "Útiles"],
     "disponible": true
   },
   {
     "id": 3,
-    "nombre": "Maceta geométrica",
-    "descripcion": "Diseño moderno, ideal para suculentas.",
+    "nombre": "Servilltero de Regalo de Navidad",
+    "material": "PLA+",
+    "descripcion": "Hermoso diseño y tamaño ideal para tu mesa navideña.",
     "precio": 40,
-    "foto": "/fotos/maceta.jpg",
-    "disponible": false
-  }
+    "fotos": ["/fotos/maceta.webp", "/fotos/maceta2.webp"],
+    "categoria": ["Navidad", "Útiles"],
+    "disponible": true
+  },
+  {
+    "id": 4,
+    "nombre": "Servilltero de Reno",
+    "material": "PLA+",
+    "descripcion": "Tierno reno que añade un toque festivo a tu mesa.",
+    "precio": 30,
+    "fotos": ["/fotos/servilltero_reno.webp", "/fotos/servilltero_reno2.webp"],
+    "categoria": ["Navidad", "Útiles"],
+    "disponible": true
+  },
+  {
+    "id": 5,
+    "nombre": "Pila para Agua Bendita",
+    "material": "PETG+",
+    "descripcion": "Perfecta para mantener el agua bendita en tu hogar con diseño elegante.",
+    "precio": 200,
+    "fotos": ["/fotos/agua_bendita.webp", "/fotos/agua_bendita2.webp"],
+    "categoria": ["Decorativos", "Útiles"],
+    "disponible": true
+  },
+  {
+    "id": 6,
+    "nombre": "Mano decorativa de Grinch",
+    "material": "PLA+",
+    "descripcion": "Diseño divertido y único, ideal para los fanáticos del Grinch.",
+    "precio": 220,
+    "foto": "/fotos/mano_grinch.webp",
+    "categoria": ["Navidad", "Decorativos"],
+    "disponible": true
+  },
+  {
+    "id": 7,
+    "nombre": "Letras \"Feliz Navidad\"",
+    "material": "PLA+",
+    "descripcion": "Letras decorativas para celebrar la temporada navideña.",
+    "precio": 40,
+    "foto": "/fotos/letras_feliz_navidad.webp",
+    "categoria": ["Navidad", "Decorativos"],
+    "disponible": true
+  },
+    {
+        "id": 8,
+        "nombre": "Organizador de Escritorio de Harry Potter",
+        "material": "PLA+",
+        "descripcion": "Organizador de escritorio con diseño de Harry Potter, ideal para los fanáticos de la saga.",
+        "precio": 190,
+        "fotos": ["/fotos/organizador_harryP.webp", "/fotos/organizador_harryP2.webp"],
+        "categoria": ["Decorativos", "Útiles"],
+        "disponible": true
+    },
+    {
+        "id": 9,
+        "nombre": "Reno con Textura",
+        "material": "PLA+",
+        "descripcion": "Lindos renos con textura, perfectos para decorar tu hogar en Navidad. (PRECIO POR UNIDAD)",
+        "precio": 70,
+        "foto": "/fotos/renos_textura.webp",
+        "categoria": ["Decorativos"],
+        "disponible": true
+    }
 ]
+
