@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nombre": "Soporte para monitor",
+    "descripcion": "Impreso en PETG negro, resistente y ligero.",
+    "precio": 85,
+    "foto": "/fotos/soporte.jpg",
+    "disponible": true
+  },
+  {
+    "id": 2,
+    "nombre": "Llavero personalizado",
+    "descripcion": "Con el nombre o logo que quieras.",
+    "precio": 15,
+    "foto": "/fotos/llavero.jpg",
+    "disponible": true
+  },
+  {
+    "id": 3,
+    "nombre": "Maceta geométrica",
+    "descripcion": "Diseño moderno, ideal para suculentas.",
+    "precio": 40,
+    "foto": "/fotos/maceta.jpg",
+    "disponible": false
+  }
+]
